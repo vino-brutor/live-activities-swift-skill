@@ -1,4 +1,4 @@
-# live-activities-swift
+# live-activities-swift-skill
 
 A Claude skill for building iOS **Live Activities** in Swift with **ActivityKit** — Lock Screen UI, Dynamic Island, local and server-driven updates, interactive buttons, and multi-platform reach (Home Screen, Mac, CarPlay, Apple Watch).
 
