@@ -1,10 +1,3 @@
-Aqui está a revisão do seu `README.md` ajustada para refletir que os arquivos `SKILL.md` e a pasta `references/` agora estão organizados dentro do diretório **`Skill/`** no repositório.
-
-As instruções de instalação, caminhos de estrutura de diretórios e comandos de *symlink* foram atualizados de forma consistente:
-
----
-
-```markdown
 # live-activities-swift
 
 A Skill for building iOS **Live Activities** in Swift with **ActivityKit** — Lock Screen UI, Dynamic Island, local and server-driven updates, interactive buttons, and multi-platform reach (Home Screen, Mac, CarPlay, Apple Watch).
